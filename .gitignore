@@ -1,0 +1,26 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor / agent
+.vscode/
+.opencode/
+.commandcode/
+.agents/
+
+# Data, yield files, and generated outputs
+data/
+plots/
+*.npz
+*.png
+
+# Tests, docs, and notes
+tests/
+docs/
+src/potluck/tests/
+src/potluck/explanations/
+src/potluck/learn/
+src/potluck/README.md
+src/potluck/summary.txt
